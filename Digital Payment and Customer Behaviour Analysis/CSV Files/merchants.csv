@@ -1,0 +1,501 @@
+merchant_id,name,category,city,state,upi_vpa,avg_ticket,monthly_volume,is_active
+MRC0001,Wagle Goswami and Taneja,Financial Services,Patna,Bihar,waglegoswa90@oksbi,62145.74,206,1
+MRC0002,Aggarwal Dixit and Bahri,Healthcare,Hyderabad,Telangana,aggarwaldi841@ybl,2572.45,459,1
+MRC0003,Saini-Om,Education,Mumbai,Maharashtra,saini-om908@oksbi,4122.27,170,1
+MRC0004,Srivastava and Sons,Fashion & Apparel,Hyderabad,Telangana,srivastava167@upi,2544.32,264,1
+MRC0005,Chopra Ltd,Utilities,Surat,Gujarat,chopraltd180@okhdfcbank,1661.69,344,1
+MRC0006,Sandal-Krishnamurthy,Fashion & Apparel,Hyderabad,Telangana,sandal-kri67@okhdfcbank,1673.49,301,1
+MRC0007,Magar Iyengar and Ratti,Entertainment,Delhi,Delhi,magariyeng969@axl,548.23,695,1
+MRC0008,Parikh Char and Rai,Fashion & Apparel,Bhopal,Madhya Pradesh,parikhchar705@axl,987.67,292,1
+MRC0009,Hayre-Konda,Fashion & Apparel,Hyderabad,Telangana,hayre-kond599@ibl,1306.5,239,1
+MRC0010,Bath-Nayar,Travel & Transport,Lucknow,Uttar Pradesh,bath-nayar162@oksbi,3855.74,621,1
+MRC0011,Sinha-Khosla,Entertainment,Delhi,Delhi,sinha-khos703@ybl,1415.93,701,1
+MRC0012,Nath Tailor and Kari,Grocery,Bhopal,Madhya Pradesh,nathtailor500@okaxis,949.16,991,1
+MRC0013,Babu-Bose,Healthcare,Mumbai,Maharashtra,babu-bose356@ibl,4599.5,405,1
+MRC0014,Devan and Sons,Entertainment,Bangalore,Karnataka,devanandso336@ybl,560.38,132,1
+MRC0015,Bassi-Jayaraman,Entertainment,Bhopal,Madhya Pradesh,bassi-jaya634@paytm,1161.14,919,1
+MRC0016,Sachar-Warrior,Fashion & Apparel,Indore,Madhya Pradesh,sachar-war788@okaxis,4436.01,76,1
+MRC0017,Bora Chauhan and Sastry,Healthcare,Lucknow,Uttar Pradesh,borachauha314@upi,6427.69,294,1
+MRC0018,Deshmukh Kant and Kala,Travel & Transport,Bangalore,Karnataka,deshmukhka675@axl,5180.58,1179,1
+MRC0019,Prabhakar Inc,Electronics,Vadodara,Gujarat,prabhakari752@ibl,47430.4,20,1
+MRC0020,Kunda Inc,Utilities,Indore,Madhya Pradesh,kundainc288@okaxis,767.04,611,1
+MRC0021,Rege Dara and Mand,Education,Hyderabad,Telangana,regedaraan983@okaxis,19898.07,184,1
+MRC0022,Sengupta Kadakia and Chander,Entertainment,Mumbai,Maharashtra,senguptaka128@okicici,1080.1,497,1
+MRC0023,Khalsa-Dani,Education,Chennai,Tamil Nadu,khalsa-dan399@ybl,4643.08,30,1
+MRC0024,Krishna PLC,Entertainment,Delhi,Delhi,krishnaplc619@paytm,1788.2,925,1
+MRC0025,Khosla Basu and Soni,Food & Beverage,Lucknow,Uttar Pradesh,khoslabasu417@oksbi,588.33,1778,1
+MRC0026,Malhotra Ganesh and Ahuja,Healthcare,Pune,Maharashtra,malhotraga433@okhdfcbank,6996.32,475,1
+MRC0027,Kalita-Sabharwal,Fashion & Apparel,Delhi,Delhi,kalita-sab386@axl,4831.23,69,1
+MRC0028,Chaudhry-Chakrabarti,Food & Beverage,Delhi,Delhi,chaudhry-c26@paytm,304.45,342,1
+MRC0029,Karnik Mall and Acharya,Education,Indore,Madhya Pradesh,karnikmall564@upi,12841.06,86,1
+MRC0030,Palla-Parikh,Travel & Transport,Chennai,Tamil Nadu,palla-pari7@ibl,760.2,2679,1
+MRC0031,Gala-Bala,Entertainment,Delhi,Delhi,gala-bala759@okaxis,1453.25,409,1
+MRC0032,Chatterjee Bail and Maharaj,Travel & Transport,Vadodara,Gujarat,chatterjee687@oksbi,2623.86,2835,1
+MRC0033,Gera and Sons,Healthcare,Hyderabad,Telangana,geraandson408@cnrb,8553.98,95,1
+MRC0034,Bath Ltd,Electronics,Delhi,Delhi,bathltd636@okicici,48940.19,169,1
+MRC0035,Hayre and Sons,Grocery,Patna,Bihar,hayreandso830@upi,1917.17,1402,1
+MRC0036,Deo LLC,Food & Beverage,Surat,Gujarat,deollc348@ibl,237.5,509,1
+MRC0037,Bhat-Sengupta,Entertainment,Jaipur,Rajasthan,bhat-sengu388@okicici,1952.47,570,1
+MRC0038,Desai Inc,Food & Beverage,Bhopal,Madhya Pradesh,desaiinc635@oksbi,365.79,455,1
+MRC0039,Jayaraman LLC,Entertainment,Pune,Maharashtra,jayaramanl19@cnrb,1873.89,163,1
+MRC0040,Mistry Sankaran and Dube,Entertainment,Mumbai,Maharashtra,mistrysank616@okicici,1397.73,581,1
+MRC0041,Bhatnagar Dutt and Som,Financial Services,Vadodara,Gujarat,bhatnagard90@okaxis,1971.31,96,1
+MRC0042,Amble-Garg,Healthcare,Pune,Maharashtra,amble-garg233@upi,7832.45,131,1
+MRC0043,Banerjee-Walia,Entertainment,Hyderabad,Telangana,banerjee-w504@ibl,908.42,989,1
+MRC0044,Salvi Inc,Fashion & Apparel,Bangalore,Karnataka,salviinc746@paytm,1457.77,249,0
+MRC0045,Dugar and Sons,Electronics,Coimbatore,Tamil Nadu,dugarandso99@okaxis,27266.17,51,1
+MRC0046,Dube Group,Financial Services,Bangalore,Karnataka,dubegroup186@okicici,88140.45,125,1
+MRC0047,Saran and Sons,Fashion & Apparel,Jaipur,Rajasthan,saranandso735@okaxis,1939.66,184,1
+MRC0048,Ganesan Lata and Venkatesh,Education,Vadodara,Gujarat,ganesanlat645@cnrb,18293.8,108,1
+MRC0049,Wali Narayan and Sethi,Fashion & Apparel,Delhi,Delhi,walinaraya718@ibl,4477.92,301,1
+MRC0050,Walia Ltd,Entertainment,Hyderabad,Telangana,walialtd173@axl,1193.13,866,1
+MRC0051,Kale Sen and Sandal,Healthcare,Jaipur,Rajasthan,kalesenand825@okicici,1628.82,162,1
+MRC0052,Saxena LLC,Grocery,Lucknow,Uttar Pradesh,saxenallc754@ibl,589.78,916,1
+MRC0053,Lad-Kala,Healthcare,Mumbai,Maharashtra,lad-kala566@okaxis,2161.36,319,1
+MRC0054,Bahri Hayre and Ravi,Utilities,Vadodara,Gujarat,bahrihayre205@oksbi,305.67,606,1
+MRC0055,Prashad-Wason,Entertainment,Lucknow,Uttar Pradesh,prashad-wa272@okicici,996.21,300,1
+MRC0056,Chand-D’Alia,Food & Beverage,Bhopal,Madhya Pradesh,chand-d’al61@upi,599.12,1033,1
+MRC0057,Date Bhagat and Karpe,Education,Hyderabad,Telangana,datebhagat324@okicici,15795.78,168,1
+MRC0058,Walla Chowdhury and Srinivas,Utilities,Lucknow,Uttar Pradesh,wallachowd161@cnrb,2431.6,590,1
+MRC0059,Deshmukh-Bera,Travel & Transport,Lucknow,Uttar Pradesh,deshmukh-b919@oksbi,6017.96,4907,1
+MRC0060,Gole Yohannan and Kata,Grocery,Lucknow,Uttar Pradesh,goleyohann492@okhdfcbank,543.77,375,1
+MRC0061,Khosla Inc,Education,Lucknow,Uttar Pradesh,khoslainc934@ibl,8892.45,43,1
+MRC0062,Borah Khurana and Yohannan,Fashion & Apparel,Nagpur,Maharashtra,borahkhura82@ybl,1024.63,124,0
+MRC0063,Chacko Nori and Vohra,Fashion & Apparel,Hyderabad,Telangana,chackonori14@okhdfcbank,1209.61,323,1
+MRC0064,Chander Lad and Lal,Fashion & Apparel,Mumbai,Maharashtra,chanderlad312@oksbi,4096.64,346,1
+MRC0065,Deshpande-Gokhale,Grocery,Indore,Madhya Pradesh,deshpande-801@oksbi,704.22,722,1
+MRC0066,Sane Group,Electronics,Kochi,Kerala,sanegroup609@axl,34834.01,200,1
+MRC0067,Dey and Sons,Food & Beverage,Chennai,Tamil Nadu,deyandsons474@cnrb,300.29,771,1
+MRC0068,Chakraborty Vasa and Divan,Entertainment,Chennai,Tamil Nadu,chakrabort953@upi,1669.59,641,1
+MRC0069,Sathe Bora and Sami,Electronics,Patna,Bihar,satheboraa145@ybl,48737.31,30,1
+MRC0070,Buch Nagy and Sharma,Entertainment,Chennai,Tamil Nadu,buchnagyan8@cnrb,918.41,123,0
+MRC0071,Majumdar LLC,Utilities,Nagpur,Maharashtra,majumdarll289@ibl,2293.52,731,1
+MRC0072,Bali Inc,Utilities,Bhopal,Madhya Pradesh,baliinc543@upi,2290.26,720,1
+MRC0073,Bajwa Ltd,Fashion & Apparel,Hyderabad,Telangana,bajwaltd68@cnrb,4336.92,350,1
+MRC0074,Chacko LLC,Entertainment,Bangalore,Karnataka,chackollc126@okhdfcbank,755.03,169,1
+MRC0075,Bumb Inc,Utilities,Ahmedabad,Gujarat,bumbinc829@paytm,1005.12,650,1
+MRC0076,Gupta Srivastava and Chaudhari,Financial Services,Hyderabad,Telangana,guptasriva211@okhdfcbank,28838.43,117,1
+MRC0077,Yohannan-Prabhu,Food & Beverage,Delhi,Delhi,yohannan-p977@axl,616.49,1636,1
+MRC0078,Bal Ltd,Healthcare,Patna,Bihar,balltd156@cnrb,588.33,318,1
+MRC0079,Pandit LLC,Grocery,Hyderabad,Telangana,panditllc281@upi,1994.28,1271,1
+MRC0080,Contractor-Thaman,Electronics,Mumbai,Maharashtra,contractor444@cnrb,31285.48,181,1
+MRC0081,Mann Master and Lal,Education,Jaipur,Rajasthan,mannmaster845@okicici,12064.06,134,1
+MRC0082,Chada PLC,Travel & Transport,Chennai,Tamil Nadu,chadaplc242@paytm,4068.04,4583,1
+MRC0083,Zacharia Group,Entertainment,Mumbai,Maharashtra,zachariagr231@axl,1009.9,545,1
+MRC0084,Swaminathan-Vig,Fashion & Apparel,Bangalore,Karnataka,swaminatha868@okaxis,3001.0,107,1
+MRC0085,Dora and Sons,Grocery,Nagpur,Maharashtra,doraandson583@axl,556.96,1444,1
+MRC0086,Thaker-Basak,Utilities,Bangalore,Karnataka,thaker-bas787@cnrb,2995.29,531,1
+MRC0087,Raghavan-Singh,Grocery,Hyderabad,Telangana,raghavan-s398@oksbi,1477.11,906,1
+MRC0088,Tripathi Group,Grocery,Lucknow,Uttar Pradesh,tripathigr926@ybl,332.12,296,1
+MRC0089,Bal-Basu,Grocery,Pune,Maharashtra,bal-basu245@okicici,940.44,1379,1
+MRC0090,Bawa Agate and Lal,Education,Jaipur,Rajasthan,bawaagatea118@okaxis,9663.85,177,1
+MRC0091,Purohit LLC,Travel & Transport,Surat,Gujarat,purohitllc994@okicici,7673.47,2903,1
+MRC0092,Om Chakrabarti and Pathak,Travel & Transport,Indore,Madhya Pradesh,omchakraba614@oksbi,6777.74,4301,1
+MRC0093,Varty Maharaj and Wagle,Education,Lucknow,Uttar Pradesh,vartymahar935@upi,19473.31,95,1
+MRC0094,Ravel Group,Financial Services,Mumbai,Maharashtra,ravelgroup349@okhdfcbank,53375.74,210,1
+MRC0095,Das Keer and Sachar,Financial Services,Pune,Maharashtra,daskeerand338@okhdfcbank,17026.72,169,1
+MRC0096,Luthra PLC,Healthcare,Patna,Bihar,luthraplc196@okhdfcbank,9766.82,108,1
+MRC0097,Nagy LLC,Education,Lucknow,Uttar Pradesh,nagyllc137@okhdfcbank,8708.81,88,1
+MRC0098,Bawa Pau and Mukherjee,Travel & Transport,Hyderabad,Telangana,bawapauand429@oksbi,1911.23,3416,1
+MRC0099,Prashad Ltd,Entertainment,Chennai,Tamil Nadu,prashadltd494@upi,551.24,608,1
+MRC0100,Baral Ltd,Food & Beverage,Bangalore,Karnataka,baralltd515@oksbi,750.59,1319,1
+MRC0101,Bera-Ray,Travel & Transport,Delhi,Delhi,bera-ray436@cnrb,6797.0,3579,1
+MRC0102,Khosla Group,Travel & Transport,Vadodara,Gujarat,khoslagrou880@cnrb,3003.13,2285,1
+MRC0103,Sharma Pant and Badal,Entertainment,Bangalore,Karnataka,sharmapant443@upi,1772.24,372,1
+MRC0104,Vora Goyal and Dass,Education,Bangalore,Karnataka,voragoyala1@ybl,8677.43,88,1
+MRC0105,Bhat LLC,Entertainment,Coimbatore,Tamil Nadu,bhatllc349@okicici,1264.89,407,1
+MRC0106,Das Group,Entertainment,Delhi,Delhi,dasgroup31@axl,1247.37,105,1
+MRC0107,Wadhwa-Dash,Entertainment,Chennai,Tamil Nadu,wadhwa-das557@cnrb,404.1,294,1
+MRC0108,Wadhwa Ahluwalia and Lal,Food & Beverage,Vadodara,Gujarat,wadhwaahlu990@paytm,173.27,359,1
+MRC0109,Kuruvilla Goel and Som,Healthcare,Hyderabad,Telangana,kuruvillag550@okhdfcbank,8348.03,390,1
+MRC0110,Kothari-Varty,Grocery,Hyderabad,Telangana,kothari-va72@ibl,381.04,1316,1
+MRC0111,Radhakrishnan Ltd,Electronics,Vadodara,Gujarat,radhakrish61@ybl,39113.83,130,1
+MRC0112,Wadhwa Ltd,Financial Services,Bangalore,Karnataka,wadhwaltd525@oksbi,54556.8,214,1
+MRC0113,Ratta LLC,Food & Beverage,Bangalore,Karnataka,rattallc363@okhdfcbank,471.09,1299,0
+MRC0114,Dubey Ltd,Grocery,Chennai,Tamil Nadu,dubeyltd852@upi,1199.15,1402,1
+MRC0115,Dhaliwal Ltd,Education,Delhi,Delhi,dhaliwallt364@paytm,4970.16,154,1
+MRC0116,Merchant-Garde,Electronics,Nagpur,Maharashtra,merchant-g978@okaxis,13817.64,124,1
+MRC0117,Mohanty Reddy and Mishra,Fashion & Apparel,Delhi,Delhi,mohantyred646@upi,1416.6,97,1
+MRC0118,Bail and Sons,Fashion & Apparel,Visakhapatnam,Andhra Pradesh,bailandson981@okicici,1243.59,335,1
+MRC0119,De-Pillay,Grocery,Bangalore,Karnataka,de-pillay21@oksbi,1681.57,860,1
+MRC0120,Wadhwa Sankar and Kala,Grocery,Ahmedabad,Gujarat,wadhwasank272@oksbi,897.76,1266,1
+MRC0121,Mukherjee LLC,Financial Services,Hyderabad,Telangana,mukherjeel144@ibl,6076.8,200,1
+MRC0122,Shere Inc,Electronics,Mumbai,Maharashtra,shereinc414@upi,15012.47,167,1
+MRC0123,Manne-Ramakrishnan,Entertainment,Bangalore,Karnataka,manne-rama818@ibl,678.65,367,1
+MRC0124,Pant LLC,Travel & Transport,Bangalore,Karnataka,pantllc413@ybl,1413.59,3155,1
+MRC0125,Basak-Grover,Utilities,Delhi,Delhi,basak-grov229@okaxis,892.95,110,1
+MRC0126,Karnik-Pillay,Travel & Transport,Chennai,Tamil Nadu,karnik-pil242@okicici,3172.93,3817,1
+MRC0127,Grover-Memon,Fashion & Apparel,Hyderabad,Telangana,grover-mem931@oksbi,3928.47,73,1
+MRC0128,Bajaj Ltd,Entertainment,Nagpur,Maharashtra,bajajltd13@ybl,1646.76,707,1
+MRC0129,Singhal Group,Grocery,Mumbai,Maharashtra,singhalgro500@okaxis,1299.05,474,1
+MRC0130,Sabharwal-Mammen,Entertainment,Mumbai,Maharashtra,sabharwal-101@ybl,1091.08,772,1
+MRC0131,Varghese-Wali,Healthcare,Hyderabad,Telangana,varghese-w46@upi,4467.24,171,1
+MRC0132,Bajaj Kara and Chopra,Travel & Transport,Surat,Gujarat,bajajkaraa784@okhdfcbank,2038.46,4389,1
+MRC0133,Khurana-Tella,Healthcare,Mumbai,Maharashtra,khurana-te360@paytm,2742.07,172,1
+MRC0134,Gokhale Majumdar and Narula,Education,Lucknow,Uttar Pradesh,gokhalemaj906@axl,4268.38,194,1
+MRC0135,Desai Shroff and Bhatia,Utilities,Surat,Gujarat,desaishrof626@okaxis,1392.26,136,1
+MRC0136,Oak Barad and Mann,Financial Services,Mumbai,Maharashtra,oakbaradan390@okicici,95027.9,76,1
+MRC0137,Bhandari Manne and Khare,Electronics,Hyderabad,Telangana,bhandarima99@ybl,7613.26,45,1
+MRC0138,Kalita and Sons,Healthcare,Ahmedabad,Gujarat,kalitaands319@okaxis,9226.2,79,1
+MRC0139,Hari-Vora,Financial Services,Nagpur,Maharashtra,hari-vora257@axl,34180.28,33,1
+MRC0140,Murty-Das,Healthcare,Bangalore,Karnataka,murty-das928@paytm,3085.29,489,1
+MRC0141,Kapadia-Dhaliwal,Financial Services,Nagpur,Maharashtra,kapadia-dh439@paytm,95797.24,214,1
+MRC0142,Chana Inc,Grocery,Delhi,Delhi,chanainc773@oksbi,795.94,292,1
+MRC0143,Sha Vora and Shukla,Fashion & Apparel,Delhi,Delhi,shavoraand645@okaxis,910.45,200,1
+MRC0144,Dasgupta Bava and Issac,Food & Beverage,Chennai,Tamil Nadu,dasguptaba175@ybl,257.25,1770,0
+MRC0145,Chand Ltd,Fashion & Apparel,Lucknow,Uttar Pradesh,chandltd607@okaxis,2727.85,144,1
+MRC0146,Hora Tailor and Kalita,Travel & Transport,Delhi,Delhi,horatailor989@ybl,390.67,1625,1
+MRC0147,Ravel Ltd,Grocery,Jaipur,Rajasthan,ravelltd467@upi,1230.84,936,1
+MRC0148,Kara-Baral,Utilities,Delhi,Delhi,kara-baral153@upi,598.04,345,1
+MRC0149,Banerjee-Bose,Utilities,Delhi,Delhi,banerjee-b400@okhdfcbank,1631.16,752,1
+MRC0150,Tiwari Group,Entertainment,Hyderabad,Telangana,tiwarigrou932@axl,657.3,609,1
+MRC0151,Ramachandran-Chandran,Healthcare,Delhi,Delhi,ramachandr930@paytm,8736.23,399,1
+MRC0152,Tella-Ray,Healthcare,Pune,Maharashtra,tella-ray332@paytm,8748.39,464,1
+MRC0153,Vohra Anand and Anne,Financial Services,Pune,Maharashtra,vohraanand993@oksbi,12872.42,168,1
+MRC0154,Joshi Inc,Education,Vadodara,Gujarat,joshiinc131@upi,7200.76,160,1
+MRC0155,Chhabra LLC,Electronics,Mumbai,Maharashtra,chhabrallc775@axl,28406.74,95,1
+MRC0156,Choudhury-Datta,Food & Beverage,Hyderabad,Telangana,choudhury-308@ybl,321.04,543,1
+MRC0157,Viswanathan Arya and Konda,Healthcare,Lucknow,Uttar Pradesh,viswanatha888@cnrb,8913.57,75,1
+MRC0158,Purohit Nath and Sodhi,Financial Services,Delhi,Delhi,purohitnat588@upi,78338.61,199,1
+MRC0159,Tank Lalla and Mander,Grocery,Bangalore,Karnataka,tanklallaa559@axl,904.32,234,0
+MRC0160,Dar Sagar and Aggarwal,Education,Delhi,Delhi,darsagaran279@paytm,8115.64,93,1
+MRC0161,Kala Ramanathan and Pillai,Healthcare,Patna,Bihar,kalaramana399@cnrb,6773.1,142,1
+MRC0162,Pal Desai and Bhardwaj,Utilities,Mumbai,Maharashtra,paldesaian421@upi,2639.28,360,1
+MRC0163,Mukhopadhyay PLC,Food & Beverage,Ahmedabad,Gujarat,mukhopadhy242@axl,380.16,1111,1
+MRC0164,Dasgupta PLC,Food & Beverage,Bangalore,Karnataka,dasguptapl316@ybl,685.67,785,1
+MRC0165,Mangat Chopra and Zacharia,Fashion & Apparel,Chennai,Tamil Nadu,mangatchop693@upi,2323.71,374,1
+MRC0166,Kara-Kashyap,Travel & Transport,Delhi,Delhi,kara-kashy247@okaxis,7366.85,3281,1
+MRC0167,Wagle-Sood,Education,Pune,Maharashtra,wagle-sood37@ybl,8854.6,77,1
+MRC0168,Bala-Dewan,Grocery,Mumbai,Maharashtra,bala-dewan533@cnrb,757.0,810,0
+MRC0169,Hayer-Garde,Travel & Transport,Hyderabad,Telangana,hayer-gard650@ybl,3278.03,2036,1
+MRC0170,Dugar Kale and Tiwari,Food & Beverage,Ahmedabad,Gujarat,dugarkalea318@okhdfcbank,417.03,1195,1
+MRC0171,Borah and Sons,Education,Hyderabad,Telangana,borahandso461@upi,2969.54,102,1
+MRC0172,Maharaj-Nayak,Financial Services,Mumbai,Maharashtra,maharaj-na427@okhdfcbank,36520.26,181,1
+MRC0173,Sahota-Bose,Electronics,Delhi,Delhi,sahota-bos76@okhdfcbank,31225.56,180,1
+MRC0174,Kumer Inc,Grocery,Lucknow,Uttar Pradesh,kumerinc223@okaxis,1244.03,440,1
+MRC0175,Menon De and Venkatesh,Utilities,Delhi,Delhi,menondeand910@okaxis,2262.23,661,0
+MRC0176,Reddy Basak and Peri,Utilities,Lucknow,Uttar Pradesh,reddybasak804@cnrb,2412.75,672,1
+MRC0177,Bail Nazareth and Khanna,Grocery,Indore,Madhya Pradesh,bailnazare940@upi,1475.23,1330,0
+MRC0178,Rana-Sangha,Education,Indore,Madhya Pradesh,rana-sangh306@axl,18946.06,150,1
+MRC0179,Batra-Venkataraman,Electronics,Vadodara,Gujarat,batra-venk556@cnrb,23376.46,28,1
+MRC0180,Char Dada and Dave,Entertainment,Mumbai,Maharashtra,chardadaan621@ybl,523.87,243,1
+MRC0181,Badami-Basak,Grocery,Indore,Madhya Pradesh,badami-bas205@ybl,758.05,937,1
+MRC0182,Bhakta PLC,Electronics,Bangalore,Karnataka,bhaktaplc534@cnrb,48263.77,152,1
+MRC0183,Patel Group,Electronics,Chennai,Tamil Nadu,patelgroup836@paytm,16248.42,171,1
+MRC0184,Chakrabarti-Bala,Utilities,Delhi,Delhi,chakrabart93@okaxis,1292.3,629,1
+MRC0185,Dube-Shah,Healthcare,Surat,Gujarat,dube-shah289@axl,6828.45,238,1
+MRC0186,Nagi Ltd,Fashion & Apparel,Bhopal,Madhya Pradesh,nagiltd37@okhdfcbank,948.15,143,1
+MRC0187,Chaudhry and Sons,Grocery,Patna,Bihar,chaudhryan983@axl,1334.14,977,1
+MRC0188,Kumar LLC,Education,Mumbai,Maharashtra,kumarllc364@axl,3988.86,78,1
+MRC0189,Ben-Sani,Healthcare,Hyderabad,Telangana,ben-sani95@axl,968.54,98,1
+MRC0190,Goswami Sarin and Chopra,Utilities,Indore,Madhya Pradesh,goswamisar164@ybl,2797.58,193,1
+MRC0191,Sundaram-Samra,Education,Delhi,Delhi,sundaram-s489@upi,7502.21,125,1
+MRC0192,Dhar Kade and Vohra,Food & Beverage,Indore,Madhya Pradesh,dharkadean89@oksbi,559.13,1731,0
+MRC0193,Mannan-Baria,Food & Beverage,Mumbai,Maharashtra,mannan-bar915@ibl,726.73,1619,1
+MRC0194,Khurana LLC,Grocery,Delhi,Delhi,khuranallc265@upi,846.75,1406,1
+MRC0195,Ahluwalia Wable and Sem,Entertainment,Pune,Maharashtra,ahluwaliaw381@okicici,1899.14,372,1
+MRC0196,Oommen LLC,Healthcare,Lucknow,Uttar Pradesh,oommenllc958@cnrb,1357.14,300,1
+MRC0197,Sood Ltd,Healthcare,Surat,Gujarat,soodltd353@ibl,4697.01,233,1
+MRC0198,Wadhwa Deshpande and Reddy,Electronics,Chennai,Tamil Nadu,wadhwadesh560@ybl,47896.02,69,1
+MRC0199,Kala and Sons,Grocery,Ahmedabad,Gujarat,kalaandson173@okaxis,342.87,263,1
+MRC0200,Prasad Dash and Bera,Food & Beverage,Patna,Bihar,prasaddash474@upi,196.97,571,1
+MRC0201,Prabhakar Group,Food & Beverage,Hyderabad,Telangana,prabhakarg686@paytm,408.61,572,1
+MRC0202,Badami Batta and Tripathi,Utilities,Pune,Maharashtra,badamibatt133@oksbi,1098.78,213,1
+MRC0203,Bhattacharyya-Mann,Travel & Transport,Chennai,Tamil Nadu,bhattachar809@okicici,1562.26,4465,1
+MRC0204,Gopal-Babu,Fashion & Apparel,Mumbai,Maharashtra,gopal-babu676@okaxis,3781.16,181,1
+MRC0205,Sethi Kumer and Gandhi,Travel & Transport,Kochi,Kerala,sethikumer443@okhdfcbank,3888.23,1206,1
+MRC0206,Salvi-Prashad,Education,Mumbai,Maharashtra,salvi-pras685@cnrb,9515.85,95,1
+MRC0207,Minhas Shan and Chakraborty,Financial Services,Pune,Maharashtra,minhasshan894@ibl,8459.32,108,1
+MRC0208,Merchant Dhillon and Wason,Entertainment,Jaipur,Rajasthan,merchantdh316@cnrb,428.43,1000,1
+MRC0209,Rajagopalan-Kothari,Healthcare,Ahmedabad,Gujarat,rajagopala477@cnrb,7999.91,51,1
+MRC0210,Narayanan PLC,Electronics,Delhi,Delhi,narayananp48@upi,5160.31,153,1
+MRC0211,Menon Inc,Entertainment,Delhi,Delhi,menoninc560@cnrb,693.1,274,1
+MRC0212,Mukherjee Hayer and Gill,Fashion & Apparel,Chennai,Tamil Nadu,mukherjeeh285@okhdfcbank,2027.11,278,1
+MRC0213,Chokshi and Sons,Travel & Transport,Vadodara,Gujarat,chokshiand393@ybl,3241.06,2216,1
+MRC0214,Menon and Sons,Travel & Transport,Pune,Maharashtra,menonandso101@okhdfcbank,6840.38,1493,1
+MRC0215,Raval-Bhakta,Grocery,Coimbatore,Tamil Nadu,raval-bhak885@oksbi,932.97,538,1
+MRC0216,Bajaj-Solanki,Grocery,Bangalore,Karnataka,bajaj-sola546@axl,1584.43,927,1
+MRC0217,Rao Ltd,Electronics,Hyderabad,Telangana,raoltd422@axl,48805.86,163,1
+MRC0218,Shankar Group,Entertainment,Ahmedabad,Gujarat,shankargro243@okicici,1962.2,337,1
+MRC0219,Sathe and Sons,Grocery,Mumbai,Maharashtra,satheandso177@okicici,1416.21,873,1
+MRC0220,Kalita More and Kari,Travel & Transport,Pune,Maharashtra,kalitamore20@upi,6406.34,3462,1
+MRC0221,Kannan Nanda and Pathak,Utilities,Hyderabad,Telangana,kannannand775@oksbi,2079.5,157,1
+MRC0222,Kohli Venkatesh and Devi,Fashion & Apparel,Bangalore,Karnataka,kohlivenka59@okhdfcbank,1026.18,296,1
+MRC0223,Badal Mane and Aggarwal,Travel & Transport,Mumbai,Maharashtra,badalmanea367@upi,1607.88,2325,1
+MRC0224,Reddy-Dalal,Travel & Transport,Lucknow,Uttar Pradesh,reddy-dala962@oksbi,5508.83,3564,1
+MRC0225,Saraf LLC,Electronics,Surat,Gujarat,sarafllc347@ibl,12107.77,37,1
+MRC0226,Din Group,Travel & Transport,Indore,Madhya Pradesh,dingroup544@upi,3753.35,3521,1
+MRC0227,Parmer Din and Saraf,Healthcare,Lucknow,Uttar Pradesh,parmerdina344@paytm,1198.75,250,1
+MRC0228,Lata Chander and Raja,Grocery,Nagpur,Maharashtra,latachande257@ibl,546.58,1342,1
+MRC0229,Radhakrishnan Padmanabhan and Ray,Electronics,Hyderabad,Telangana,radhakrish312@oksbi,44859.92,142,1
+MRC0230,Bora Kalita and Aurora,Fashion & Apparel,Bhopal,Madhya Pradesh,borakalita622@okicici,1528.92,395,1
+MRC0231,Subramaniam Sandhu and Chaudhari,Travel & Transport,Bangalore,Karnataka,subramania84@paytm,7580.87,3821,1
+MRC0232,Dhingra Gupta and Wadhwa,Travel & Transport,Bhopal,Madhya Pradesh,dhingragup275@paytm,968.17,627,1
+MRC0233,Nayar-Dara,Food & Beverage,Chennai,Tamil Nadu,nayar-dara681@okaxis,622.12,1360,1
+MRC0234,Handa-Loke,Travel & Transport,Surat,Gujarat,handa-loke408@cnrb,348.27,4319,1
+MRC0235,Dixit-Khosla,Financial Services,Pune,Maharashtra,dixit-khos555@cnrb,86191.64,267,1
+MRC0236,Mukhopadhyay Upadhyay and Magar,Education,Bangalore,Karnataka,mukhopadhy104@okhdfcbank,12370.8,40,1
+MRC0237,Baria Balan and Gala,Utilities,Mumbai,Maharashtra,bariabalan532@upi,2585.28,635,1
+MRC0238,Kapur-Agarwal,Healthcare,Hyderabad,Telangana,kapur-agar433@oksbi,2978.78,349,1
+MRC0239,Varkey Group,Grocery,Hyderabad,Telangana,varkeygrou692@okaxis,844.94,1166,1
+MRC0240,Raman Ramachandran and Bhatnagar,Education,Hyderabad,Telangana,ramanramac338@axl,16617.28,159,1
+MRC0241,Dada Group,Education,Pune,Maharashtra,dadagroup150@paytm,2416.17,162,1
+MRC0242,Jaggi Borde and Bumb,Healthcare,Chennai,Tamil Nadu,jaggiborde891@oksbi,3339.67,80,1
+MRC0243,Hans Natt and Bal,Travel & Transport,Vadodara,Gujarat,hansnattan409@okaxis,850.42,3512,1
+MRC0244,Bhatti Group,Financial Services,Pune,Maharashtra,bhattigrou390@oksbi,9854.82,76,1
+MRC0245,Bhalla Mallick and Buch,Utilities,Kochi,Kerala,bhallamall524@ybl,1744.74,304,1
+MRC0246,Bora-Nagy,Entertainment,Surat,Gujarat,bora-nagy917@cnrb,410.12,358,1
+MRC0247,Setty Group,Education,Chennai,Tamil Nadu,settygroup586@ibl,10244.44,45,1
+MRC0248,Vig and Sons,Food & Beverage,Delhi,Delhi,vigandsons780@okhdfcbank,211.01,1901,1
+MRC0249,Savant Sabharwal and Dhawan,Fashion & Apparel,Jaipur,Rajasthan,savantsabh602@ibl,3152.77,363,1
+MRC0250,Pillay and Sons,Utilities,Mumbai,Maharashtra,pillayands839@cnrb,893.64,750,1
+MRC0251,Mammen Madan and Badal,Food & Beverage,Mumbai,Maharashtra,mammenmada68@paytm,424.58,898,1
+MRC0252,Sastry-Savant,Fashion & Apparel,Lucknow,Uttar Pradesh,sastry-sav227@okicici,4515.02,81,1
+MRC0253,Manda Raman and Gaba,Utilities,Nagpur,Maharashtra,mandaraman46@okhdfcbank,1747.31,793,1
+MRC0254,Sen and Sons,Grocery,Patna,Bihar,senandsons282@okaxis,1541.81,1003,0
+MRC0255,Rau Sabharwal and De,Education,Bhopal,Madhya Pradesh,rausabharw927@okicici,17780.62,128,1
+MRC0256,Devan Padmanabhan and Bahl,Fashion & Apparel,Delhi,Delhi,devanpadma208@paytm,4078.8,340,1
+MRC0257,Chanda Swamy and Som,Fashion & Apparel,Mumbai,Maharashtra,chandaswam878@axl,823.28,339,1
+MRC0258,Batta-Dyal,Fashion & Apparel,Lucknow,Uttar Pradesh,batta-dyal443@okaxis,1343.55,119,1
+MRC0259,Bhavsar Lall and Bajaj,Healthcare,Coimbatore,Tamil Nadu,bhavsarlal373@okaxis,8865.39,381,1
+MRC0260,Viswanathan-Walla,Utilities,Delhi,Delhi,viswanatha683@paytm,344.67,567,1
+MRC0261,Bhavsar-Hayer,Travel & Transport,Hyderabad,Telangana,bhavsar-ha787@axl,6349.34,997,1
+MRC0262,Jain Group,Electronics,Mumbai,Maharashtra,jaingroup267@cnrb,21831.38,55,1
+MRC0263,Chakraborty and Sons,Utilities,Vadodara,Gujarat,chakrabort500@ibl,439.3,692,1
+MRC0264,Parmar-Garg,Travel & Transport,Delhi,Delhi,parmar-gar960@cnrb,5816.98,1190,1
+MRC0265,Pai Group,Electronics,Chennai,Tamil Nadu,paigroup276@okaxis,31941.96,27,1
+MRC0266,Sibal PLC,Utilities,Delhi,Delhi,sibalplc571@axl,749.82,643,1
+MRC0267,Shetty Inc,Electronics,Pune,Maharashtra,shettyinc786@okaxis,29437.61,144,1
+MRC0268,Gala Ltd,Utilities,Chennai,Tamil Nadu,galaltd915@okicici,2626.41,423,1
+MRC0269,Brar PLC,Fashion & Apparel,Kochi,Kerala,brarplc946@okaxis,1991.3,94,1
+MRC0270,Acharya Group,Financial Services,Pune,Maharashtra,acharyagro917@okaxis,81313.76,78,1
+MRC0271,Kanda Group,Education,Chennai,Tamil Nadu,kandagroup603@okaxis,17361.11,29,1
+MRC0272,Varghese Ltd,Healthcare,Nagpur,Maharashtra,vargheselt509@okicici,6832.04,184,0
+MRC0273,Deo-Sibal,Financial Services,Chennai,Tamil Nadu,deo-sibal967@oksbi,11678.21,293,1
+MRC0274,Pai-Puri,Electronics,Surat,Gujarat,pai-puri310@oksbi,11839.47,136,1
+MRC0275,Gupta and Sons,Entertainment,Ahmedabad,Gujarat,guptaandso354@ybl,1786.3,438,0
+MRC0276,Borde-Minhas,Entertainment,Delhi,Delhi,borde-minh558@cnrb,1089.33,466,1
+MRC0277,Lalla-Bawa,Education,Chennai,Tamil Nadu,lalla-bawa983@cnrb,19986.76,44,1
+MRC0278,Ganguly Naidu and Batta,Entertainment,Pune,Maharashtra,gangulynai672@ibl,1462.14,406,1
+MRC0279,Randhawa LLC,Entertainment,Bhopal,Madhya Pradesh,randhawall409@axl,507.31,275,1
+MRC0280,Bassi Chandra and Sankar,Travel & Transport,Delhi,Delhi,bassichand286@ibl,2810.62,2980,1
+MRC0281,Mane-Bera,Grocery,Vadodara,Gujarat,mane-bera143@ybl,1993.68,1194,1
+MRC0282,Seth and Sons,Entertainment,Pune,Maharashtra,sethandson446@ibl,1641.94,154,1
+MRC0283,Krishna Chaudry and Rao,Fashion & Apparel,Bangalore,Karnataka,krishnacha685@ibl,907.09,85,0
+MRC0284,Warrior-Chokshi,Grocery,Delhi,Delhi,warrior-ch108@axl,1382.58,434,1
+MRC0285,Sheth Ltd,Education,Mumbai,Maharashtra,shethltd599@okaxis,9150.04,45,1
+MRC0286,Varghese-Garde,Education,Ahmedabad,Gujarat,varghese-g752@ibl,18430.44,61,1
+MRC0287,Borde Inc,Education,Pune,Maharashtra,bordeinc49@okicici,10441.51,24,1
+MRC0288,Chanda Group,Grocery,Surat,Gujarat,chandagrou134@cnrb,415.2,271,1
+MRC0289,Yadav Gopal and Chaudry,Electronics,Delhi,Delhi,yadavgopal681@okaxis,19792.99,96,1
+MRC0290,Hari Lal and Venkataraman,Education,Indore,Madhya Pradesh,harilaland973@okicici,14635.47,93,1
+MRC0291,Garg-Oak,Education,Lucknow,Uttar Pradesh,garg-oak786@okicici,14743.7,145,1
+MRC0292,Swamy Sarma and Kaur,Utilities,Patna,Bihar,swamysarma70@okhdfcbank,671.27,603,1
+MRC0293,Kata-Zacharia,Entertainment,Pune,Maharashtra,kata-zacha274@ybl,266.75,148,1
+MRC0294,Contractor PLC,Food & Beverage,Delhi,Delhi,contractor487@paytm,333.08,889,1
+MRC0295,Nagar Group,Financial Services,Mumbai,Maharashtra,nagargroup289@okhdfcbank,44197.79,274,1
+MRC0296,Nigam and Sons,Grocery,Bangalore,Karnataka,nigamandso26@ybl,1918.78,403,1
+MRC0297,Sengupta Bajaj and Tailor,Entertainment,Surat,Gujarat,senguptaba842@ibl,1754.22,547,1
+MRC0298,Sangha Rau and Dani,Fashion & Apparel,Indore,Madhya Pradesh,sangharaua531@okhdfcbank,841.98,79,1
+MRC0299,Sridhar-Bhat,Financial Services,Bangalore,Karnataka,sridhar-bh147@ybl,46767.16,142,1
+MRC0300,Taneja-Keer,Food & Beverage,Hyderabad,Telangana,taneja-kee137@cnrb,734.8,1662,1
+MRC0301,Vasa-Din,Fashion & Apparel,Bangalore,Karnataka,vasa-din742@ibl,2669.4,99,1
+MRC0302,Patla Inc,Food & Beverage,Nagpur,Maharashtra,patlainc369@cnrb,332.11,1326,1
+MRC0303,Zachariah-Dhawan,Travel & Transport,Mumbai,Maharashtra,zachariah-440@paytm,1932.33,2800,1
+MRC0304,Garg and Sons,Education,Delhi,Delhi,gargandson861@okaxis,10659.6,148,1
+MRC0305,Palla LLC,Food & Beverage,Hyderabad,Telangana,pallallc652@paytm,306.65,1311,1
+MRC0306,Dutta Chadha and Ramaswamy,Utilities,Ahmedabad,Gujarat,duttachadh472@ibl,1913.57,423,1
+MRC0307,Pau Aurora and Nayak,Travel & Transport,Hyderabad,Telangana,pauauroraa958@ibl,3492.19,3589,1
+MRC0308,Sem Cheema and Lanka,Travel & Transport,Coimbatore,Tamil Nadu,semcheemaa720@ybl,5772.51,2300,1
+MRC0309,Doctor-Bora,Education,Patna,Bihar,doctor-bor218@okaxis,15759.34,91,1
+MRC0310,Ghosh Bora and Dewan,Fashion & Apparel,Delhi,Delhi,ghoshboraa205@paytm,2577.55,180,1
+MRC0311,Rao-Shan,Travel & Transport,Lucknow,Uttar Pradesh,rao-shan314@oksbi,2437.82,1591,1
+MRC0312,Baral Warrior and Loyal,Food & Beverage,Mumbai,Maharashtra,baralwarri968@paytm,521.93,692,1
+MRC0313,Sani PLC,Food & Beverage,Bangalore,Karnataka,saniplc980@cnrb,476.44,1865,1
+MRC0314,Mani Babu and Dutt,Education,Hyderabad,Telangana,manibabuan59@cnrb,15744.89,122,1
+MRC0315,Barad LLC,Grocery,Pune,Maharashtra,baradllc210@paytm,685.73,1045,1
+MRC0316,Karpe Ltd,Financial Services,Lucknow,Uttar Pradesh,karpeltd222@axl,4600.27,264,1
+MRC0317,Sant Krishna and Tripathi,Grocery,Mumbai,Maharashtra,santkrishn992@okaxis,384.05,933,1
+MRC0318,De-Misra,Healthcare,Mumbai,Maharashtra,de-misra279@paytm,9366.03,158,1
+MRC0319,Nazareth Vala and Bhatti,Healthcare,Mumbai,Maharashtra,nazarethva129@okaxis,9152.17,190,1
+MRC0320,Chad Mander and Palan,Financial Services,Patna,Bihar,chadmander682@okaxis,18350.6,106,1
+MRC0321,Tripathi-Shankar,Healthcare,Pune,Maharashtra,tripathi-s149@oksbi,524.51,147,1
+MRC0322,Sastry Inc,Grocery,Hyderabad,Telangana,sastryinc629@cnrb,1847.72,930,1
+MRC0323,Gola-Keer,Healthcare,Pune,Maharashtra,gola-keer623@oksbi,2142.15,187,1
+MRC0324,Ratti Sem and Ramakrishnan,Grocery,Hyderabad,Telangana,rattiseman830@ibl,874.72,643,0
+MRC0325,Hayre-Zacharia,Entertainment,Mumbai,Maharashtra,hayre-zach210@okaxis,1362.6,885,1
+MRC0326,Grover Bal and Seth,Food & Beverage,Jaipur,Rajasthan,groverbala551@okhdfcbank,248.25,1027,1
+MRC0327,Rai-Brahmbhatt,Grocery,Bhopal,Madhya Pradesh,rai-brahmb482@oksbi,754.78,1474,1
+MRC0328,Bhatt Shenoy and Talwar,Grocery,Ahmedabad,Gujarat,bhattsheno124@axl,874.48,838,1
+MRC0329,Wali Tailor and Rajagopalan,Grocery,Bhopal,Madhya Pradesh,walitailor511@axl,1761.29,1036,1
+MRC0330,Doctor Sarin and Tiwari,Education,Mumbai,Maharashtra,doctorsari178@okaxis,10885.23,142,1
+MRC0331,Dube-Dayal,Electronics,Pune,Maharashtra,dube-dayal43@paytm,38908.2,85,1
+MRC0332,Varty-Hayre,Healthcare,Bangalore,Karnataka,varty-hayr230@upi,6048.37,253,1
+MRC0333,Barad-Wali,Grocery,Delhi,Delhi,barad-wali318@okicici,644.94,352,1
+MRC0334,Viswanathan-Acharya,Education,Hyderabad,Telangana,viswanatha984@oksbi,8988.05,174,1
+MRC0335,Grewal-Khanna,Education,Kochi,Kerala,grewal-kha283@cnrb,3408.85,78,1
+MRC0336,Ben-Luthra,Travel & Transport,Mumbai,Maharashtra,ben-luthra430@ybl,3195.39,1129,1
+MRC0337,Patel Group,Fashion & Apparel,Mumbai,Maharashtra,patelgroup611@ybl,3818.33,333,1
+MRC0338,Narula-Shan,Travel & Transport,Vadodara,Gujarat,narula-sha930@ibl,3103.75,2139,1
+MRC0339,Barad Balasubramanian and Dash,Utilities,Bangalore,Karnataka,baradbalas379@okhdfcbank,594.36,306,1
+MRC0340,Mammen PLC,Electronics,Coimbatore,Tamil Nadu,mammenplc892@oksbi,45699.64,90,1
+MRC0341,Oommen LLC,Grocery,Chennai,Tamil Nadu,oommenllc396@paytm,1445.18,1118,1
+MRC0342,Krishnamurthy-Gopal,Fashion & Apparel,Bangalore,Karnataka,krishnamur519@okhdfcbank,2177.25,311,1
+MRC0343,Ramaswamy Sharma and Ramesh,Education,Mumbai,Maharashtra,ramaswamys786@paytm,5577.02,194,1
+MRC0344,Dey LLC,Financial Services,Mumbai,Maharashtra,deyllc43@okhdfcbank,34469.24,275,1
+MRC0345,Menon Grewal and Koshy,Financial Services,Mumbai,Maharashtra,menongrewa322@axl,86707.0,158,1
+MRC0346,Deol Walia and Luthra,Electronics,Hyderabad,Telangana,deolwaliaa935@oksbi,21979.92,69,1
+MRC0347,Kapadia-Hayer,Financial Services,Lucknow,Uttar Pradesh,kapadia-ha253@ibl,75113.06,295,1
+MRC0348,Chauhan Oak and Ravel,Financial Services,Chennai,Tamil Nadu,chauhanoak685@oksbi,31466.55,41,1
+MRC0349,Lad Inc,Grocery,Bangalore,Karnataka,ladinc845@cnrb,1741.09,934,1
+MRC0350,Narang Grover and Walia,Electronics,Patna,Bihar,naranggrov921@okicici,13684.97,86,1
+MRC0351,Subramanian-Gokhale,Fashion & Apparel,Chennai,Tamil Nadu,subramania909@axl,3930.26,126,1
+MRC0352,Ramachandran-Ganesh,Healthcare,Bhopal,Madhya Pradesh,ramachandr15@ibl,3995.53,369,1
+MRC0353,Garg Raval and Kant,Fashion & Apparel,Pune,Maharashtra,gargravala476@upi,2751.56,206,1
+MRC0354,Kapadia Oza and Wagle,Education,Bangalore,Karnataka,kapadiaoza512@paytm,3415.92,81,1
+MRC0355,Pingle Chaudry and Kapoor,Fashion & Apparel,Ahmedabad,Gujarat,pinglechau886@ybl,3273.33,129,1
+MRC0356,Cherian Raman and Pingle,Fashion & Apparel,Delhi,Delhi,cherianram560@ibl,2165.46,72,1
+MRC0357,Bal-Suri,Electronics,Surat,Gujarat,bal-suri399@cnrb,14645.67,77,0
+MRC0358,Lall Raju and Nair,Fashion & Apparel,Bhopal,Madhya Pradesh,lallrajuan636@okhdfcbank,1624.6,125,1
+MRC0359,Nagi Group,Fashion & Apparel,Pune,Maharashtra,nagigroup286@upi,2775.08,307,1
+MRC0360,Mani Lal and Kapur,Travel & Transport,Nagpur,Maharashtra,manilaland680@okhdfcbank,3473.1,621,1
+MRC0361,Hari LLC,Entertainment,Hyderabad,Telangana,harillc597@paytm,1813.98,494,1
+MRC0362,Dar Vala and Borde,Financial Services,Indore,Madhya Pradesh,darvalaand840@oksbi,87827.39,294,1
+MRC0363,Srivastava PLC,Financial Services,Ahmedabad,Gujarat,srivastava855@axl,30189.09,175,1
+MRC0364,Gala-Batta,Fashion & Apparel,Chennai,Tamil Nadu,gala-batta83@cnrb,1324.73,227,1
+MRC0365,Vig Ltd,Grocery,Ahmedabad,Gujarat,vigltd409@okhdfcbank,1298.5,426,1
+MRC0366,Keer-Luthra,Utilities,Chennai,Tamil Nadu,keer-luthr515@axl,1861.81,222,1
+MRC0367,Chadha LLC,Travel & Transport,Mumbai,Maharashtra,chadhallc799@upi,6232.63,2595,1
+MRC0368,Ramesh LLC,Entertainment,Delhi,Delhi,rameshllc805@cnrb,558.33,800,1
+MRC0369,Nanda LLC,Utilities,Ahmedabad,Gujarat,nandallc700@okicici,1252.78,659,1
+MRC0370,Chokshi-Narain,Travel & Transport,Jaipur,Rajasthan,chokshi-na997@upi,7338.08,1897,1
+MRC0371,Jain-Chhabra,Entertainment,Indore,Madhya Pradesh,jain-chhab958@cnrb,676.34,433,1
+MRC0372,Ghose LLC,Fashion & Apparel,Vadodara,Gujarat,ghosellc382@cnrb,4441.58,361,1
+MRC0373,Kala Saini and Soni,Grocery,Ahmedabad,Gujarat,kalasainia770@ybl,1446.31,1177,1
+MRC0374,Vohra Chatterjee and Khanna,Travel & Transport,Nagpur,Maharashtra,vohrachatt401@okhdfcbank,7451.89,3971,1
+MRC0375,Sem-Nadig,Entertainment,Delhi,Delhi,sem-nadig470@ybl,1598.1,124,0
+MRC0376,Babu PLC,Fashion & Apparel,Delhi,Delhi,babuplc372@okicici,2703.23,113,0
+MRC0377,Doctor-Chopra,Entertainment,Delhi,Delhi,doctor-cho951@okaxis,1518.9,240,1
+MRC0378,Chahal-Banik,Healthcare,Chennai,Tamil Nadu,chahal-ban645@cnrb,7915.13,444,1
+MRC0379,Goel-Shan,Financial Services,Jaipur,Rajasthan,goel-shan720@okicici,9213.34,251,1
+MRC0380,Wadhwa-Dara,Fashion & Apparel,Bangalore,Karnataka,wadhwa-dar478@cnrb,2337.31,309,1
+MRC0381,Viswanathan Solanki and Bhasin,Healthcare,Pune,Maharashtra,viswanatha526@cnrb,8005.87,340,1
+MRC0382,Deep Sridhar and Ahuja,Healthcare,Surat,Gujarat,deepsridha615@okicici,3901.77,484,1
+MRC0383,Patel-Dayal,Utilities,Chennai,Tamil Nadu,patel-daya813@cnrb,389.86,473,1
+MRC0384,Varkey PLC,Healthcare,Pune,Maharashtra,varkeyplc140@ybl,3536.81,210,1
+MRC0385,Pall Ratti and Gaba,Food & Beverage,Bangalore,Karnataka,pallrattia956@upi,623.66,1328,1
+MRC0386,Narayanan PLC,Financial Services,Mumbai,Maharashtra,narayananp245@upi,60439.97,235,1
+MRC0387,Saha-Bhardwaj,Healthcare,Jaipur,Rajasthan,saha-bhard865@okaxis,7024.67,283,1
+MRC0388,Toor-Sagar,Electronics,Delhi,Delhi,toor-sagar452@oksbi,5404.58,180,1
+MRC0389,Yohannan-Sathe,Healthcare,Coimbatore,Tamil Nadu,yohannan-s814@upi,3882.6,474,1
+MRC0390,Misra-Ganesh,Fashion & Apparel,Pune,Maharashtra,misra-gane875@ibl,2371.6,111,1
+MRC0391,Tailor Ltd,Grocery,Bhopal,Madhya Pradesh,tailorltd816@ybl,1474.23,1168,1
+MRC0392,Uppal-Nazareth,Education,Delhi,Delhi,uppal-naza243@okaxis,7087.96,145,1
+MRC0393,Mammen Nori and Sami,Electronics,Hyderabad,Telangana,mammennori684@ibl,14437.06,152,1
+MRC0394,Nadig-Mani,Fashion & Apparel,Hyderabad,Telangana,nadig-mani342@upi,2947.71,109,1
+MRC0395,Thakkar and Sons,Travel & Transport,Patna,Bihar,thakkarand545@oksbi,354.9,2354,1
+MRC0396,Dani-Butala,Education,Bangalore,Karnataka,dani-butal527@axl,7863.8,67,1
+MRC0397,Sangha Natarajan and Bal,Education,Lucknow,Uttar Pradesh,sanghanata908@ybl,10030.12,138,1
+MRC0398,Ahuja Inc,Food & Beverage,Delhi,Delhi,ahujainc887@paytm,341.17,300,1
+MRC0399,Dugal LLC,Entertainment,Delhi,Delhi,dugalllc382@okhdfcbank,1150.65,128,1
+MRC0400,Karpe-Kata,Grocery,Pune,Maharashtra,karpe-kata265@upi,757.71,1358,1
+MRC0401,Khalsa and Sons,Food & Beverage,Pune,Maharashtra,khalsaands52@ybl,182.32,847,1
+MRC0402,D’Alia Nanda and Nadig,Utilities,Ahmedabad,Gujarat,d’alianand235@paytm,493.83,277,1
+MRC0403,Joshi Inc,Education,Mumbai,Maharashtra,joshiinc187@paytm,7847.44,104,1
+MRC0404,Oak-Srivastava,Travel & Transport,Ahmedabad,Gujarat,oak-srivas828@axl,6370.45,4098,1
+MRC0405,Vig and Sons,Fashion & Apparel,Mumbai,Maharashtra,vigandsons235@oksbi,2320.01,82,1
+MRC0406,Sandal Gopal and Chaudhry,Entertainment,Kochi,Kerala,sandalgopa196@paytm,1809.76,708,1
+MRC0407,Mitter-Mane,Education,Ahmedabad,Gujarat,mitter-man361@oksbi,7819.13,195,1
+MRC0408,Vohra Rajagopal and Raju,Fashion & Apparel,Bhopal,Madhya Pradesh,vohrarajag336@ybl,4915.95,155,1
+MRC0409,Swaminathan Dhawan and Tata,Food & Beverage,Indore,Madhya Pradesh,swaminatha704@okaxis,507.83,1165,1
+MRC0410,Kapadia Sampath and Sen,Utilities,Surat,Gujarat,kapadiasam879@upi,2741.24,322,1
+MRC0411,Sastry Master and Sachdev,Education,Hyderabad,Telangana,sastrymast897@axl,10415.64,188,1
+MRC0412,Ahuja and Sons,Food & Beverage,Hyderabad,Telangana,ahujaandso729@okaxis,754.22,1768,1
+MRC0413,Varma-Ganesh,Food & Beverage,Bangalore,Karnataka,varma-gane565@okicici,207.27,769,1
+MRC0414,Mani-Kadakia,Food & Beverage,Indore,Madhya Pradesh,mani-kadak743@ybl,634.46,1650,1
+MRC0415,Vora and Sons,Utilities,Ahmedabad,Gujarat,voraandson910@cnrb,1038.23,628,1
+MRC0416,Cherian Ltd,Electronics,Bangalore,Karnataka,cherianltd885@okicici,7759.06,68,1
+MRC0417,Gupta Inc,Grocery,Bangalore,Karnataka,guptainc298@okicici,1438.23,520,1
+MRC0418,Iyengar PLC,Grocery,Mumbai,Maharashtra,iyengarplc900@ybl,1883.63,361,1
+MRC0419,Amble Ltd,Grocery,Delhi,Delhi,ambleltd895@okicici,1544.42,1359,1
+MRC0420,Chanda-Bhargava,Healthcare,Pune,Maharashtra,chanda-bha484@okicici,2581.87,375,1
+MRC0421,Anand-Chana,Electronics,Indore,Madhya Pradesh,anand-chan807@ibl,37126.78,177,1
+MRC0422,Konda Sagar and Lala,Healthcare,Hyderabad,Telangana,kondasagar275@cnrb,7300.75,259,1
+MRC0423,Dutta-Jani,Education,Chennai,Tamil Nadu,dutta-jani984@okaxis,17261.57,132,1
+MRC0424,Sheth Pai and Bajwa,Electronics,Bhopal,Madhya Pradesh,shethpaian682@cnrb,32116.93,145,1
+MRC0425,Gandhi Sinha and Raval,Healthcare,Pune,Maharashtra,gandhisinh609@okhdfcbank,2214.06,373,1
+MRC0426,Chahal Shah and Goel,Travel & Transport,Nagpur,Maharashtra,chahalshah223@cnrb,7840.79,2588,0
+MRC0427,Palla Group,Entertainment,Bangalore,Karnataka,pallagroup269@axl,1018.23,950,1
+MRC0428,Nagi-Lad,Food & Beverage,Lucknow,Uttar Pradesh,nagi-lad60@okhdfcbank,259.61,1836,1
+MRC0429,Patil Lata and Sule,Utilities,Mumbai,Maharashtra,patillataa844@ibl,2989.56,417,1
+MRC0430,Raghavan and Sons,Food & Beverage,Ahmedabad,Gujarat,raghavanan433@axl,588.82,606,0
+MRC0431,Bali Nanda and Dhar,Grocery,Visakhapatnam,Andhra Pradesh,balinandaa856@ibl,1163.02,1110,1
+MRC0432,Chana Vaidya and Setty,Grocery,Mumbai,Maharashtra,chanavaidy553@cnrb,423.6,1319,1
+MRC0433,Khosla-Chaudry,Electronics,Chennai,Tamil Nadu,khosla-cha292@okaxis,5586.17,48,1
+MRC0434,Bera-Gopal,Entertainment,Ahmedabad,Gujarat,bera-gopal262@ybl,681.84,814,1
+MRC0435,Sarraf Dara and Singh,Electronics,Surat,Gujarat,sarrafdara416@paytm,42624.06,54,1
+MRC0436,Bhatnagar Group,Grocery,Kochi,Kerala,bhatnagarg697@cnrb,1847.65,331,1
+MRC0437,Kale Issac and Savant,Grocery,Coimbatore,Tamil Nadu,kaleissaca371@ybl,447.06,1363,1
+MRC0438,Kalla Grewal and Balakrishnan,Fashion & Apparel,Hyderabad,Telangana,kallagrewa73@okicici,4573.25,318,1
+MRC0439,Gopal-Gera,Healthcare,Mumbai,Maharashtra,gopal-gera871@okaxis,8152.54,138,0
+MRC0440,Kala Ltd,Entertainment,Visakhapatnam,Andhra Pradesh,kalaltd658@upi,1175.89,633,1
+MRC0441,Garg-Chaudhuri,Grocery,Bangalore,Karnataka,garg-chaud164@okicici,1078.35,1111,1
+MRC0442,Sane Narain and Borra,Healthcare,Bangalore,Karnataka,sanenarain988@cnrb,9538.4,453,1
+MRC0443,Mitter Keer and Dhawan,Electronics,Mumbai,Maharashtra,mitterkeer364@okhdfcbank,38503.8,164,1
+MRC0444,Ganesan LLC,Entertainment,Mumbai,Maharashtra,ganesanllc147@okhdfcbank,280.83,604,1
+MRC0445,Patla Konda and Zachariah,Grocery,Pune,Maharashtra,patlakonda459@okhdfcbank,1967.56,283,1
+MRC0446,Nagarajan PLC,Utilities,Delhi,Delhi,nagarajanp707@paytm,563.0,274,1
+MRC0447,Loke-Sahni,Utilities,Kochi,Kerala,loke-sahni214@okhdfcbank,1159.69,694,1
+MRC0448,Suresh Ltd,Entertainment,Bangalore,Karnataka,sureshltd641@oksbi,1450.33,455,1
+MRC0449,Sheth Tailor and Kanda,Travel & Transport,Mumbai,Maharashtra,shethtailo892@ibl,356.03,2669,1
+MRC0450,Ramaswamy LLC,Fashion & Apparel,Delhi,Delhi,ramaswamyl550@axl,2724.04,368,1
+MRC0451,Bahri PLC,Grocery,Chennai,Tamil Nadu,bahriplc450@okaxis,1158.28,397,1
+MRC0452,Lal-Kulkarni,Food & Beverage,Bangalore,Karnataka,lal-kulkar914@paytm,786.69,1483,1
+MRC0453,Tara Dada and Gole,Utilities,Visakhapatnam,Andhra Pradesh,taradadaan229@paytm,421.71,247,1
+MRC0454,Sarna-Agate,Utilities,Hyderabad,Telangana,sarna-agat733@upi,2233.58,516,1
+MRC0455,Ghosh Group,Healthcare,Bhopal,Madhya Pradesh,ghoshgroup922@okaxis,6081.91,245,1
+MRC0456,Edwin Inc,Utilities,Surat,Gujarat,edwininc220@upi,775.24,749,1
+MRC0457,Koshy-Sidhu,Utilities,Indore,Madhya Pradesh,koshy-sidh467@paytm,865.09,129,1
+MRC0458,Tank Chowdhury and Kala,Fashion & Apparel,Mumbai,Maharashtra,tankchowdh618@okicici,4379.99,273,1
+MRC0459,Narain-Devi,Education,Chennai,Tamil Nadu,narain-dev235@upi,15829.65,66,1
+MRC0460,Venkataraman Kibe and De,Entertainment,Pune,Maharashtra,venkataram175@ybl,305.72,927,1
+MRC0461,Bala Ltd,Healthcare,Lucknow,Uttar Pradesh,balaltd646@okaxis,3266.72,251,1
+MRC0462,Desai LLC,Education,Visakhapatnam,Andhra Pradesh,desaillc995@axl,11487.72,104,1
+MRC0463,Bhagat-Guha,Electronics,Kochi,Kerala,bhagat-guh194@okhdfcbank,6304.86,39,1
+MRC0464,Barad Inc,Travel & Transport,Bangalore,Karnataka,baradinc307@okhdfcbank,940.62,3165,1
+MRC0465,Suresh-Shroff,Entertainment,Surat,Gujarat,suresh-shr767@paytm,949.34,990,0
+MRC0466,Thakur Toor and Sarma,Travel & Transport,Hyderabad,Telangana,thakurtoor921@ybl,2214.02,3033,1
+MRC0467,Kade-Pradhan,Electronics,Mumbai,Maharashtra,kade-pradh864@ybl,37064.35,118,1
+MRC0468,Varkey Parikh and Goyal,Food & Beverage,Mumbai,Maharashtra,varkeypari17@cnrb,293.49,1202,1
+MRC0469,Warrior Group,Utilities,Bangalore,Karnataka,warriorgro436@okaxis,637.56,235,1
+MRC0470,Baria and Sons,Education,Mumbai,Maharashtra,bariaandso711@okaxis,17698.34,148,1
+MRC0471,Mall LLC,Healthcare,Hyderabad,Telangana,mallllc742@okicici,9286.51,435,1
+MRC0472,Rama Ltd,Financial Services,Mumbai,Maharashtra,ramaltd515@axl,50291.8,286,0
+MRC0473,Nagi Inc,Fashion & Apparel,Bangalore,Karnataka,nagiinc241@paytm,4793.98,294,0
+MRC0474,Bhavsar-Palan,Entertainment,Vadodara,Gujarat,bhavsar-pa156@okicici,1000.42,573,1
+MRC0475,Kade Ltd,Financial Services,Hyderabad,Telangana,kadeltd232@upi,99329.25,230,1
+MRC0476,Chander Bajaj and Dixit,Healthcare,Bhopal,Madhya Pradesh,chanderbaj998@ibl,5459.64,452,1
+MRC0477,Ganesh Pall and Bajwa,Healthcare,Lucknow,Uttar Pradesh,ganeshpall331@axl,925.67,240,1
+MRC0478,Mitter and Sons,Financial Services,Mumbai,Maharashtra,mitterands70@paytm,29829.82,229,1
+MRC0479,Malhotra-Vaidya,Utilities,Surat,Gujarat,malhotra-v452@okicici,1878.28,213,1
+MRC0480,Bhandari PLC,Financial Services,Coimbatore,Tamil Nadu,bhandaripl495@oksbi,32693.4,237,1
+MRC0481,Ahluwalia PLC,Education,Chennai,Tamil Nadu,ahluwaliap247@axl,13986.22,130,1
+MRC0482,Singhal-Butala,Utilities,Delhi,Delhi,singhal-bu262@ibl,373.16,169,1
+MRC0483,Tata Inc,Healthcare,Vadodara,Gujarat,tatainc138@okhdfcbank,4894.73,176,1
+MRC0484,Contractor Dhillon and Rao,Entertainment,Mumbai,Maharashtra,contractor260@okhdfcbank,1253.04,517,1
+MRC0485,Dora Ltd,Grocery,Delhi,Delhi,doraltd906@okhdfcbank,1733.28,821,1
+MRC0486,D’Alia and Sons,Fashion & Apparel,Kochi,Kerala,d’aliaands118@cnrb,3495.77,250,1
+MRC0487,Dalal Ltd,Electronics,Coimbatore,Tamil Nadu,dalalltd8@okhdfcbank,33244.53,174,1
+MRC0488,Sharma Rout and Shukla,Grocery,Vadodara,Gujarat,sharmarout941@okicici,1149.38,978,1
+MRC0489,Dewan Bera and Contractor,Travel & Transport,Vadodara,Gujarat,dewanberaa36@oksbi,3148.09,727,1
+MRC0490,Chakraborty D’Alia and Chowdhury,Grocery,Pune,Maharashtra,chakrabort94@ibl,1563.62,339,1
+MRC0491,Rau-Cheema,Electronics,Lucknow,Uttar Pradesh,rau-cheema333@ibl,29974.6,158,1
+MRC0492,Golla Inc,Education,Visakhapatnam,Andhra Pradesh,gollainc18@paytm,15924.32,96,1
+MRC0493,Balay Group,Entertainment,Mumbai,Maharashtra,balaygroup984@okaxis,1063.25,471,1
+MRC0494,Oza Ltd,Utilities,Bangalore,Karnataka,ozaltd182@oksbi,2225.76,494,1
+MRC0495,Wadhwa Sarma and Kothari,Travel & Transport,Delhi,Delhi,wadhwasarm988@oksbi,5352.93,3671,1
+MRC0496,Kala Inc,Entertainment,Coimbatore,Tamil Nadu,kalainc65@ybl,1418.01,233,1
+MRC0497,Hans-Sankar,Fashion & Apparel,Mumbai,Maharashtra,hans-sanka246@cnrb,1139.04,384,1
+MRC0498,Nazareth-Joshi,Electronics,Pune,Maharashtra,nazareth-j40@ibl,12720.53,31,1
+MRC0499,Arya Gola and Shah,Fashion & Apparel,Nagpur,Maharashtra,aryagolaan617@upi,4156.61,351,1
+MRC0500,Mitra Verma and Chawla,Healthcare,Coimbatore,Tamil Nadu,mitraverma377@upi,2658.23,430,1

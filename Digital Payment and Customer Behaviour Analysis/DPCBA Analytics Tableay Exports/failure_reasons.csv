@@ -1,0 +1,7 @@
+reason,txn_count,lost_amount,pct
+Insufficient funds,147,783756.0,18.99
+Daily limit exceeded,136,728104.0,17.57
+Network error,130,761704.0,16.8
+VPA not found,126,604684.0,16.28
+Incorrect UPI PIN,122,571542.0,15.76
+Bank server timeout,113,494613.0,14.6

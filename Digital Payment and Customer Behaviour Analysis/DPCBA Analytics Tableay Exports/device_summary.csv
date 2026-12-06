@@ -1,0 +1,4 @@
+device_type,txns,gmv_mn,vol_pct,fraud_pct
+Android,35344,156.56,71.8,0.308
+iOS,10449,47.03,21.2,0.316
+Web,3433,14.87,7.0,0.379
